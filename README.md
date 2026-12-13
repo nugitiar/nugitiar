@@ -1,6 +1,6 @@
 <div align="center">
 
-### nugitiar · Lifetime Learner
+### nugitiar · Lifelong Learner
 
 *Focused on continuous growth, practical tools, and structured problem-solving.*
 
